@@ -1,0 +1,6 @@
+interface:
+  display_name: "和善园经营分析"
+  short_description: "Analyze Heshanyuan-style restaurant ops Excel data."
+  default_prompt: "Use $heshanyuan-ops-analysis to analyze the Heshanyuan-style operations Excel workbook."
+policy:
+  allow_implicit_invocation: true
